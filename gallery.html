@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Наша Галерея</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Специфические стили для галереи */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover; /* Чтобы фото не искажались */
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+        .gallery-item img:hover {
+            transform: scale(1.05);
+        }
+        .back-btn {
+            display: block;
+            width: 150px;
+            margin: 20px auto;
+            text-align: center;
+            padding: 10px;
+            background: #ff6b6b;
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+    <script src="script.js"></script>
+    <a href="index.html" class="back-link">← Вернуться к ленточке</a>
+    <h1 style="text-align: center; margin-top: 50px;">Наш момент ❤️</h1>
+    
+
+     <div class="gallery-grid">
+    <div class="gallery-item">
+        <img src="tg.photo1.jpg.png" alt="1">
+    </div>
+    <div class="gallery-item">
+        <img src="tg.photo2.jpg.png" alt="2">
+    </div>
+    <div class="gallery-item">
+        <img src="tg.photo3.jpg.png" alt="3">
+    </div>
+    <div class="gallery-item">
+        <img src="tg.photo4.jpg.png" alt="4">
+    </div>
+    <div class="gallery-item">
+        <img src="tg.photo5.jpg.png" alt="5">
+    </div>
+    <div class="gallery-item">
+        <img src="tg.photo6.jpg.png" alt="6">
+    </div>
+    <div class="gallery-item">
+        <img src="tg.photo7.jpg.png" alt="7">
+    </div>
+    <div class="gallery-item">
+        <img src="tg.photo8.jpg.png" alt="8">
+    </div>
+    <div class="gallery-item">
+        <img src="tg.photo9.jpg.png" alt="9">
+    </div>
+    <div class="love-letter">
+    <p>Ты самое дорогое что у меня есть манюнечка, я тебя безумно сильно люблю</p>
+</div>
+
+</div>
+
+<div id="photo-modal" class="modal" onclick="closePhoto()">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="full-img">
+    <div id="caption"></div>
+</div>
+    
+</body>
+</html>
